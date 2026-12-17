@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 80 1100 1000" width="480" height="436" role="img" aria-label="Batu bertopi toga dengan simbol kode yang melayang">
+  <title>Batu ngoding</title>
+
+  
+  <ellipse cx="598" cy="1010" rx="390" ry="36" fill="#a78bd0" opacity="0.35">
+    <animate attributeName="rx" values="390;360;390" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+  </ellipse>
+
+  
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,&#39;Courier New&#39;,monospace" font-weight="700" text-anchor="middle">
+    <g transform="translate(190,860)" fill="#8b4fd8" font-size="76">
+      <text opacity="0">&lt;/&gt;
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -560" dur="5s" begin="0s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.7;1" dur="5s" begin="0s" repeatCount="indefinite" />
+      </text>
+    </g>
+    <g transform="translate(1030,880)" fill="#b794ec" font-size="84">
+      <text opacity="0">{ }
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -600" dur="5.5s" begin="0.8s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.7;1" dur="5.5s" begin="0.8s" repeatCount="indefinite" />
+      </text>
+    </g>
+    <g transform="translate(120,640)" fill="#b794ec" font-size="64">
+      <text opacity="0">;
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -420" dur="4.5s" begin="1.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.7;1" dur="4.5s" begin="1.6s" repeatCount="indefinite" />
+      </text>
+    </g>
+    <g transform="translate(1110,650)" fill="#8b4fd8" font-size="64">
+      <text opacity="0">01
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -430" dur="4.8s" begin="2.4s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.7;1" dur="4.8s" begin="2.4s" repeatCount="indefinite" />
+      </text>
+    </g>
+    <g transform="translate(280,960)" fill="#8b4fd8" font-size="58">
+      <text opacity="0">( )
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -620" dur="5.8s" begin="3.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.7;1" dur="5.8s" begin="3.2s" repeatCount="indefinite" />
+      </text>
+    </g>
+    <g transform="translate(950,960)" fill="#b794ec" font-size="62">
+      <text opacity="0">#
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -640" dur="5.2s" begin="4s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.7;1" dur="5.2s" begin="4s" repeatCount="indefinite" />
+      </text>
+    </g>
+  </g>
+
+  
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -16;0 0" dur="3s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+
+    <path d="M365 575 L430 548 Q560 535 700 585 L830 640 L870 670 L945 800 L960 880 L915 960 L870 1005 L760 1030 L500 1030 L290 990 L262 965 L215 830 L262 700 L330 610 Z" fill="#2b282f" stroke="#000" stroke-width="8" />
+    <path d="M365 575 L430 548 L560 560 L640 625 L520 690 L440 780 L330 800 L262 700 L330 610 Z" fill="#3a363f" opacity="0.8" />
+    <path d="M640 625 L760 690 L870 670 L945 800 L880 850 L740 800 L690 700 Z" fill="#1d1b20" opacity="0.7" />
+    <path d="M285 880 L430 940 L560 930 L760 960 L915 960 L870 1005 L760 1030 L500 1030 L290 990 L262 965 Z" fill="#17151a" opacity="0.8" />
+
+    <path d="M297 400 L655 272 L1068 545 L900 625 L420 510 Z" fill="#17151a" stroke="#000" stroke-width="8" />
+    <path d="M312 402 L650 286 L690 312 L360 420 Z" fill="#3b373f" opacity="0.8" />
+    <path d="M405 545 L487 430 Q650 405 790 470 Q835 495 835 520 L840 630 Q700 605 560 545 Q480 535 405 545 Z" fill="#1f1d22" stroke="#000" stroke-width="8" />
+    <path d="M487 430 L540 432 L470 530 L420 540 Z" fill="#403c45" opacity="0.7" />
+
+    
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-4 860 392;5 860 392;-4 860 392" dur="2.4s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1" />
+      <path d="M850 390 Q890 420 905 500 Q915 545 925 585" fill="none" stroke="#000" stroke-width="26" />
+      <path d="M850 390 Q890 420 905 500 Q915 545 925 585" fill="none" stroke="#6a2fb0" stroke-width="14" />
+      <path d="M915 612 L945 795 L1010 800 L1075 745 L975 640 Z" fill="#6b2eb5" stroke="#000" stroke-width="8" />
+      <path d="M940 650 L965 790 M965 650 L995 785 M990 665 L1030 770" stroke="#4b1c85" stroke-width="6" fill="none" />
+      <circle cx="928" cy="585" r="28" fill="#7a3cc4" stroke="#000" stroke-width="8" />
+      <circle cx="918" cy="575" r="8" fill="#a77be0" opacity="0.8" />
+    </g>
+  </g>
+</svg>
